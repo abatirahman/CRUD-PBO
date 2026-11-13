@@ -5,5 +5,5 @@ def get_connection():
         host="localhost",
         user="root",
         password="root",          
-        database="bengkalis_kami"
+        database="Bengkalis_Kami"
     )
