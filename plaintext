@@ -1,0 +1,8 @@
+bengkalis_kami/
+├── assets/
+│   ├── images/          # File gambar sampul/konten
+│   └── videos/          # File video lokal (misal: zapin.mp4)
+├── database.sql         # Skrip pembuatan tabel MySQL
+├── database.py          # Modul koneksi MySQL
+├── models.py            # Seluruh Class PBO (Inheritance & CRUD)
+└── main.py              # Antarmuka Desktop (CustomTkinter)
